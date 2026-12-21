@@ -5907,7 +5907,18 @@ ArcGIS Enterprise, Portal for ArcGIS | Linux,Windows | N/A | Version: 12.2
       <guid>https://support.esri.com/en-us/patches-updates/2026/arcgis-velocity-for-arcgis-enterprise-12-2-patch-1</guid>
       <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
       <description><![CDATA[
-ArcGIS Enterprise, ArcGIS Server, ArcGIS Velocity | Linux,Windows | false | Version: 12.2
+ArcGIS Enterprise, ArcGIS Velocity | Linux,Windows | false | Version: 12.2
+      ]]></description>
+    </item>
+    
+
+    <item>
+      <title><![CDATA[ArcGIS Server Security 2026 Update 4 Supplemental Patch]]></title>
+      <link>https://support.esri.com/en-us/patches-updates/2026/arcgis-server-security-2026-update-4-supplemental-patch</link>
+      <guid>https://support.esri.com/en-us/patches-updates/2026/arcgis-server-security-2026-update-4-supplemental-patch</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[
+ArcGIS Enterprise, ArcGIS Server | Linux,Windows | security | Version: 12.2
       ]]></description>
     </item>
     
